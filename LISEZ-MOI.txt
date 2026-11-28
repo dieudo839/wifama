@@ -1,0 +1,4 @@
+Wifama Hôtel Holiday : site de démonstration (HTML, CSS, JavaScript).
+Ouvrez index.html dans le navigateur. Espace hôtel : admin.html (admin / wifama2026).
+Les réservations, messages et tarifs sont stockés dans le navigateur (démo). Pour la production : serveur, base de données, paiement et e-mails.
+À remplacer : tarifs et chambres (site.js), numéro WhatsApp (site.js et booking.js), adresse, téléphones, horaires, conditions d'annulation.
